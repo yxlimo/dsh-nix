@@ -43,13 +43,13 @@
 # site. The `installCheckPhase` boots a real profile, so drift is caught at
 # build time rather than at 3am on the NAS.
 let
-  version = "0.3.0-alpha.1";
+  version = "0.3.0-rc.1";
 
   reg = lib.removeSuffix "/" registry;
 
   src = fetchurl {
     url = "${reg}/@deepseek-ai/dsh/-/dsh-${version}.tgz";
-    hash = "sha256-f0bI4ny44PcnhC6I9kFESOJfxPhSwxHXaNal3SUPc0k=";
+    hash = "sha256-4bhWtaAlYDx+F6Z1z/jiDBGSuLBcH1iHCpKCz4rJ7j8=";
   };
 
   # 依赖树来自 npm/package-lock.json（scripts/gen-lock.py 生成）。
